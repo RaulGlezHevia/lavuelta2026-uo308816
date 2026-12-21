@@ -1,0 +1,245 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+targetNamespace="http://www.uniovi.es"
+xmlns="http://www.uniovi.es" elementFormDefault="qualified">
+	<xs:element name="etapas">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="unbounded" ref="etapa" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="etapa">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="nombreEtapa" />
+				<xs:element ref="kilometros" />
+				<xs:element ref="fecha" />
+				<xs:element ref="tiempoGanador" />
+				<xs:element ref="velocidadMedia" />
+				<xs:element ref="desnivel" />
+				<xs:element ref="ciudadComienzo" />
+				<xs:element ref="ciudadFinal" />
+				<xs:element ref="tipo" />
+				<xs:element ref="referencias" />
+				<xs:element ref="galeríaFotos" />
+				<xs:element ref="galeríaVideos" />
+				<xs:element ref="galeríaSonidos" />
+				<xs:element ref="lugarDeSalida" />
+				<xs:element ref="lugarDeMeta" />
+				<xs:element ref="hito" />
+				<xs:element ref = "puntosAnónimos" />
+				<xs:element ref="clasificadosEtapa" />
+				<xs:element ref="clasificadosGeneral" />
+				<xs:element ref="clasificadosEquipos" />
+			</xs:sequence>
+			<xs:attribute name="numeroEtapa" type="xs:ID" use="required" />
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="nombreEtapa" type="xs:string" />
+	<xs:element name="kilometros" type="xs:decimal" />
+	<xs:element name="fecha" type="xs:date" />
+	<xs:element name="tiempoGanador" type="xs:decimal" />
+	<xs:element name="velocidadMedia" type="xs:decimal" />
+	<xs:element name="desnivel" type="xs:decimal" />
+	<xs:element name="ciudadComienzo" type="xs:string" />
+	<xs:element name="ciudadFinal" type="xs:string" />
+	<xs:element name="tipo">
+		<xs:simpleType>
+			<xs:restriction base="xs:string">
+			<xs:enumeration value="Llana"/>
+			<xs:enumeration value="Montaña"/>
+			<xs:enumeration value="Contrarreloj Individual"/>
+			<xs:enumeration value="Contrarreloj por equipos"/>
+			<xs:enumeration value="Media Montaña"/>
+			</xs:restriction>
+		</xs:simpleType>
+	</xs:element>
+	<xs:element name="referencias">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="3" maxOccurs="unbounded" ref="referencia" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="referencia" type="xs:string" />
+	<xs:element name="galeríaFotos">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="5" ref="fotografía" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="fotografía" type="xs:string" />
+	<xs:element name="galeríaVideos">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="3" ref="video" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="video" type="xs:string" />
+	<xs:element name="galeríaSonidos">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="3" ref="podcast" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="podcast" type="xs:string" />
+	<xs:element name="lugarDeSalida">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="longitud" />
+				<xs:element ref="latitud" />
+				<xs:element ref="altitud" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="longitud">
+		<xs:simpleType>
+			<xs:restriction base="xs:decimal">
+			<xs:minInclusive value="-180.0"/>
+			<xs:maxInclusive value="180.0"/>
+			</xs:restriction>
+		</xs:simpleType>
+	</xs:element>
+	<xs:element name="latitud">
+		<xs:simpleType>
+			<xs:restriction base="xs:decimal">
+			<xs:minInclusive value="-90.0"/>
+			<xs:maxInclusive value="90.0"/>
+			</xs:restriction>
+		</xs:simpleType>
+	</xs:element>
+	<xs:element name="altitud">
+		<xs:simpleType>
+			<xs:restriction base="xs:decimal">
+			<xs:minInclusive value="-500"/>
+			<xs:maxInclusive value="9000"/>
+			</xs:restriction>
+		</xs:simpleType>
+	</xs:element>
+
+	<xs:element name="lugarDeMeta">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="longitud" />
+				<xs:element ref="latitud" />
+				<xs:element ref="altitud" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+
+	<xs:element name="hito">
+		<xs:complexType>
+			<xs:choice>
+				<xs:element ref="puertoMontaña" />
+				<xs:element ref="sprint" />
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="puertoMontaña">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="puertoMontañaTipo" />
+				<xs:element ref="longitud" />
+				<xs:element ref="latitud" />
+				<xs:element ref="altitud" />
+				<xs:element ref="puertoMontañaDistancia" />
+				<xs:element ref="puertoMontañaBonificado" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="puertoMontañaTipo">
+		<xs:simpleType>
+			<xs:restriction base="xs:string">
+				<xs:enumeration value="1ª Categoría"/>
+      			<xs:enumeration value="2ª Categoría"/>
+      			<xs:enumeration value="3ª Categoría"/>
+				<xs:enumeration value="Categoría Especial"/>
+			</xs:restriction>
+		</xs:simpleType>
+	</xs:element>
+
+	<xs:element name="puertoMontañaDistancia" type="xs:string" />
+	<xs:element name="puertoMontañaBonificado" type="xs:string" />
+	<xs:element name="sprint">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="longitud" />
+				<xs:element ref="latitud" />
+				<xs:element ref="altitud" />
+				<xs:element ref="sprintDistancia" />
+				<xs:element ref="sprintBonificado" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="sprintDistancia" type="xs:long" />
+	<xs:element name="sprintBonificado" type="xs:boolean" />
+	<xs:element name="puntosAnónimos">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="24" ref="puntoAnónimo" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="puntoAnónimo">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="puntoAnónimoNombre" />
+				<xs:element ref="longitud" />
+				<xs:element ref="latitud" />
+				<xs:element ref="altitud" />
+				<xs:element ref="puntoAnónimoDistancia" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="puntoAnónimoNombre" type="xs:string" />
+	<xs:element name="puntoAnónimoDistancia" type="xs:decimal" />
+	<xs:element name="clasificadosEtapa">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="unbounded" ref="clasificado" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="clasificado">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="clasificadoNombre" />
+				<xs:element ref="clasificadoPosición" />
+				<xs:element ref="clasificadoDiferencia" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="clasificadoNombre" type="xs:string" />
+	<xs:element name="clasificadoPosición" type="xs:int" />
+	<xs:element name="clasificadoDiferencia" type="xs:decimal" />
+	<xs:element name="clasificadosGeneral">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="unbounded" ref="clasificado" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="clasificadosEquipos">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element minOccurs="1" maxOccurs="unbounded" ref="equipo" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="equipo">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element ref="equipoNombre" />
+				<xs:element ref="equipoPosición" />
+				<xs:element ref="equipoDiferencia" />
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:element name="equipoNombre" type="xs:string" />
+	<xs:element name="equipoPosición" type="xs:int" />
+	<xs:element name="equipoDiferencia" type="xs:decimal" />
+</xs:schema>
