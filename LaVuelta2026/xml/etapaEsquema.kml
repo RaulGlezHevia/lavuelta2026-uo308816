@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <Placemark>
+      <name>Salida - Vera</name>
+      <description>Vera</description>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-1.863222,37.244972,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 1</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-1.903500,37.259750,126.23</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 2</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-1.924944,37.281833,156.76</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 3</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.033556,37.289444,477.98</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 4</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.054056,37.311056,427.22</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 5</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.052639,37.325639,365.03</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 6</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.035000,37.338278,280.75</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 7</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.068528,37.355000,271.83</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 8</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.090278,37.351222,318.19</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 9</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.140694,37.387750,426.33</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 10</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.134972,37.348889,336.83</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 11</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.168056,37.345000,361.25</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 12</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.208972,37.254472,633.02</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 13</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.253694,37.267639,809.55</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 14</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.280694,37.287778,913.51</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 15</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.303056,37.263833,1168.04</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 16</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.279250,37.179083,964.08</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 17</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.384861,37.071167,462.48</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 18</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.423417,37.144806,686.63</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 19</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.404639,37.193917,951.63</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 20</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.420869,37.230756,1858.79</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 21</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.453083,37.262417,1186.84</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 22</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.504639,37.266528,1786.08</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Etapa 12</name>
+      <description>Punto 23</description>
+      <Style>
+        <IconStyle>
+          <color>fffb00ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.517583,37.213556,1977.48</coordinates>
+        <altitudeMode>absolute</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta - Calar Alto</name>
+      <description>Calar Alto</description>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-2.546889,37.222028,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <name>Etapa 12 - Vera - Calar Alto</name>
+    <Placemark>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellation>1</tessellation>
+        <coordinates>-1.863222,37.244972,0.0
+-1.903500,37.259750,126.23
+-1.924944,37.281833,156.76
+-2.033556,37.289444,477.98
+-2.054056,37.311056,427.22
+-2.052639,37.325639,365.03
+-2.035000,37.338278,280.75
+-2.068528,37.355000,271.83
+-2.090278,37.351222,318.19
+-2.140694,37.387750,426.33
+-2.134972,37.348889,336.83
+-2.168056,37.345000,361.25
+-2.208972,37.254472,633.02
+-2.253694,37.267639,809.55
+-2.280694,37.287778,913.51
+-2.303056,37.263833,1168.04
+-2.279250,37.179083,964.08
+-2.384861,37.071167,462.48
+-2.423417,37.144806,686.63
+-2.404639,37.193917,951.63
+-2.420869,37.230756,1858.79
+-2.453083,37.262417,1186.84
+-2.504639,37.266528,1786.08
+-2.517583,37.213556,1977.48
+-2.546889,37.222028,0.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+      <Style>
+        <LineStyle>
+          <color>#fffb00ff</color>
+          <width>5</width>
+        </LineStyle>
+      </Style>
+    </Placemark>
+  </Document>
+</kml>

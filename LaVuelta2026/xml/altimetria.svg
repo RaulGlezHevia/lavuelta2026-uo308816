@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" viewBox="0 0 1600 600" width="640" height="240">
+  <line x1="70" y1="530" x2="1570" y2="530" stroke="black" stroke-width="2" />
+  <line x1="70" y1="40" x2="70" y2="530" stroke="black" stroke-width="2" />
+  <polyline points="70.0,530.0 117.21488595438174,520.4152140532501 154.46278511404563,513.1917256564525 270.58223289315725,437.1901225506765 306.7136854741897,449.20008884682613 326.2064825930372,463.91442698625775 351.4345738295318,483.855324532347 393.4903961584634,485.9658229437271 417.16986794717883,474.9969096756125 489.5948379351741,449.4106654820423 541.7166866746699,470.58663048411864 577.262905162065,464.8087861785242 705.5372148859544,400.50719949009647 756.3355342136855,358.73967879940903 795.7262905162065,334.1424349824721 835.6032412965186,273.9198833402544 951.3805522208884,322.1774232488967 1134.171668667467,440.85746844489086 1240.576230492197,387.8229147553332 1309.0396158463386,325.123130112314 1348.5114045618247,110.48638808679954 1413.8865546218487,269.47174767501383 1469.1326530612246,127.68978937507848 1541.1884753901563,82.40398265555439 1570.0,40.0" stroke="red" stroke-width="4" fill="none" />
+  <line x1="70.0" y1="530" x2="70.0" y2="538" stroke="black" stroke-width="1" />
+  <text x="60.0" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">0</text>
+  <line x1="160.0360144057623" y1="530" x2="160.0360144057623" y2="538" stroke="black" stroke-width="1" />
+  <text x="150.0360144057623" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">10</text>
+  <line x1="250.0720288115246" y1="530" x2="250.0720288115246" y2="538" stroke="black" stroke-width="1" />
+  <text x="240.0720288115246" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">20</text>
+  <line x1="340.10804321728693" y1="530" x2="340.10804321728693" y2="538" stroke="black" stroke-width="1" />
+  <text x="330.10804321728693" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">30</text>
+  <line x1="430.1440576230492" y1="530" x2="430.1440576230492" y2="538" stroke="black" stroke-width="1" />
+  <text x="420.1440576230492" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">40</text>
+  <line x1="520.1800720288115" y1="530" x2="520.1800720288115" y2="538" stroke="black" stroke-width="1" />
+  <text x="510.18007202881154" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">50</text>
+  <line x1="610.2160864345739" y1="530" x2="610.2160864345739" y2="538" stroke="black" stroke-width="1" />
+  <text x="600.2160864345739" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">60</text>
+  <line x1="700.2521008403362" y1="530" x2="700.2521008403362" y2="538" stroke="black" stroke-width="1" />
+  <text x="690.2521008403362" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">70</text>
+  <line x1="790.2881152460984" y1="530" x2="790.2881152460984" y2="538" stroke="black" stroke-width="1" />
+  <text x="780.2881152460984" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">80</text>
+  <line x1="880.3241296518607" y1="530" x2="880.3241296518607" y2="538" stroke="black" stroke-width="1" />
+  <text x="870.3241296518607" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">90</text>
+  <line x1="970.3601440576232" y1="530" x2="970.3601440576232" y2="538" stroke="black" stroke-width="1" />
+  <text x="960.3601440576232" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">100</text>
+  <line x1="1060.3961584633853" y1="530" x2="1060.3961584633853" y2="538" stroke="black" stroke-width="1" />
+  <text x="1050.3961584633853" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">110</text>
+  <line x1="1150.4321728691477" y1="530" x2="1150.4321728691477" y2="538" stroke="black" stroke-width="1" />
+  <text x="1140.4321728691477" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">120</text>
+  <line x1="1240.46818727491" y1="530" x2="1240.46818727491" y2="538" stroke="black" stroke-width="1" />
+  <text x="1230.46818727491" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">130</text>
+  <line x1="1330.5042016806724" y1="530" x2="1330.5042016806724" y2="538" stroke="black" stroke-width="1" />
+  <text x="1320.5042016806724" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">140</text>
+  <line x1="1420.5402160864346" y1="530" x2="1420.5402160864346" y2="538" stroke="black" stroke-width="1" />
+  <text x="1410.5402160864346" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">150</text>
+  <line x1="1510.5762304921968" y1="530" x2="1510.5762304921968" y2="538" stroke="black" stroke-width="1" />
+  <text x="1500.5762304921968" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">160</text>
+  <text x="1535" y="558" font-family="Arial" font-size="16px" style="text-anchor:middle">166.6 km</text>
+  <text x="10" y="555.2816058098099" font-family="Arial" font-size="14px" style="text-anchor:end">0 m</text>
+  <text x="10" y="436.980125351283" font-family="Arial" font-size="14px" style="text-anchor:end">500 m</text>
+  <text x="10" y="318.6786448927561" font-family="Arial" font-size="14px" style="text-anchor:end">1000 m</text>
+  <text x="10" y="200.37716443422926" font-family="Arial" font-size="14px" style="text-anchor:end">1500 m</text>
+  <text x="10" y="82.0756839757023" font-family="Arial" font-size="14px" style="text-anchor:end">2000 m</text>
+  <text x="800.0" y="592" font-family="Arial" font-size="18px" style="text-anchor:middle">Distancia (km)</text>
+</svg>

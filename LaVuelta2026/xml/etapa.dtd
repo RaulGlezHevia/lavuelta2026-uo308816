@@ -1,0 +1,87 @@
+<!ELEMENT etapas (etapa+)>
+<!ELEMENT etapa (nombreEtapa, kilometros, fecha, tiempoGanador, 
+velocidadMedia, desnivel, ciudadComienzo, ciudadFinal, tipo, referencias,galeríaFotos,galeríaVideos,
+galeríaSonidos,lugarDeSalida,lugarDeMeta,hito,puntoAnónimo,
+clasificadosEtapa,clasificadosGeneral,clasificadosEquipos)>
+
+<!ELEMENT nombreEtapa (#PCDATA)>
+<!ATTLIST etapa numeroEtapa ID #REQUIRED>
+<!ELEMENT kilometros (#PCDATA)>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT tiempoGanador (#PCDATA)>
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ELEMENT desnivel (#PCDATA)>
+<!ELEMENT ciudadComienzo (#PCDATA)>
+<!ELEMENT ciudadFinal (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+
+<!ELEMENT referencias (referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+<!ELEMENT galeríaFotos (fotografía+)>
+<!ELEMENT fotografía (#PCDATA)>
+<!ELEMENT galeríaVideos (video+)>
+<!ELEMENT video (#PCDATA)>
+<!ELEMENT galeríaSonidos (podcast+)>
+<!ELEMENT podcast (#PCDATA)>
+
+<!ELEMENT lugarDeSalida (lugarDeSalidaLongitud, 
+lugarDeSalidaLatitud, lugarDeSalidaAltitud)>
+<!ELEMENT lugarDeSalidaLongitud (#PCDATA)>
+<!ELEMENT lugarDeSalidaLatitud (#PCDATA)>
+<!ELEMENT lugarDeSalidaAltitud (#PCDATA)>
+
+
+
+<!ELEMENT lugarDeMeta (lugarDeMetaLongitud, 
+lugarDeMetaLatitud, lugarDeMetaAltitud)>
+<!ELEMENT lugarDeMetaLongitud (#PCDATA)>
+<!ELEMENT lugarDeMetaLatitud (#PCDATA)>
+<!ELEMENT lugarDeMetaAltitud (#PCDATA)>
+
+<!ELEMENT hito (puertoMontaña|sprint)>
+
+<!ELEMENT puertoMontaña (puertoMontañaLongitud,
+ puertoMontañaLatitud, puertoMontañaAltitud, 
+ puertoMontañaDistancia, puertoMontañaBonificado)>
+<!ELEMENT puertoMontañaLongitud (#PCDATA)>
+<!ELEMENT puertoMontañaLatitud (#PCDATA)>
+<!ELEMENT puertoMontañaAltitud (#PCDATA)>
+<!ELEMENT puertoMontañaDistancia (#PCDATA)>
+<!ELEMENT puertoMontañaBonificado (#PCDATA)>
+
+
+<!ELEMENT sprint (sprintLongitud, sprintLatitud, sprintAltitud, 
+sprintDistancia, sprintBonificado)>
+<!ELEMENT sprintLongitud (#PCDATA)>
+<!ELEMENT sprintLatitud (#PCDATA)>
+<!ELEMENT sprintAltitud (#PCDATA)>
+<!ELEMENT sprintDistancia (#PCDATA)>
+<!ELEMENT sprintBonificado (#PCDATA)>
+
+
+<!ELEMENT puntoAnónimo (puntoAnónimoNombre,
+ puntoAnónimoLongitud, puntoAnónimoLatitud, 
+ puntoAnónimoAltitud, puntoAnónimoDistancia)>
+
+<!ELEMENT puntoAnónimoNombre (#PCDATA)>
+<!ELEMENT puntoAnónimoLongitud (#PCDATA)>
+<!ELEMENT puntoAnónimoLatitud (#PCDATA)>
+<!ELEMENT puntoAnónimoAltitud (#PCDATA)>
+<!ELEMENT puntoAnónimoDistancia (#PCDATA)>
+
+<!ELEMENT clasificadosEtapa (clasificado+)>
+
+<!ELEMENT clasificado (clasificadoNombre, 
+clasificadoPosición, clasificadoDiferencia)>
+<!ELEMENT clasificadoNombre (#PCDATA)>
+<!ELEMENT clasificadoPosición (#PCDATA)>
+<!ELEMENT clasificadoDiferencia (#PCDATA)>
+
+
+<!ELEMENT clasificadosGeneral (clasificado+)>
+
+<!ELEMENT clasificadosEquipos (equipo+)>
+<!ELEMENT equipo (equipoNombre, equipoPosición, equipoDiferencia)>
+<!ELEMENT equipoNombre (#PCDATA)>
+<!ELEMENT equipoPosición (#PCDATA)>
+<!ELEMENT equipoDiferencia (#PCDATA)>
